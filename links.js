@@ -5,7 +5,7 @@ const links = [
     category: "Nhân sự",
     icon: "N",
     tag: "HR",
-    url: "https://example.com/xin-nghi-phep"
+    url: "https://hcm44.sapsf.com/sf/home?bplte_company=viettel&_s.crb=P%252bhr1FyvFGLZvRekJAM1DQkZo0zFY09BmypyWcmxN4A%253d"
   },
   {
     name: "SAP kế toán",
