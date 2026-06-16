@@ -1,1 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nồi Lẩu Link Viettel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" aria-label="Nồi Lẩu Link Viettel">
+      <div class="brand-mark"></div>
+      <span>Nồi Lẩu Link Viettel</span>
+    </div>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <button class="active" data-jump="hero">Trang chủ</button>
+      <button data-jump="menu">Thực đơn link</button>
+      <button data-jump="note">Ghi chú</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Menu link nội bộ cho công việc hằng ngày</div>
+        <h1>Nồi lẩu link nóng hổi.</h1>
+        <p class="subtitle">
+          Tập trung các đường dẫn quan trọng vào một menu dễ tìm, dễ bấm, dễ nhớ.
+          Mỗi món ăn là một cổng công việc để cả đội vào nhanh hơn.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#menu">Mở thực đơn link</a>
+          <button class="btn secondary" id="randomBtn">Gợi ý món hôm nay</button>
+        </div>
+      </div>
+
+      <div class="hotpot-stage" aria-label="Minh họa nồi lẩu link">
+        <div class="steam s1"></div>
+        <div class="steam s2"></div>
+        <div class="steam s3"></div>
+
+        <button class="ingredient i1" data-pick="Nghỉ phép">Nghỉ phép</button>
+        <button class="ingredient i2" data-pick="SAP">SAP</button>
+        <button class="ingredient i3" data-pick="Văn bản">Văn bản</button>
+        <button class="ingredient i4" data-pick="Báo cáo">Báo cáo</button>
+
+        <div class="pot">
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+        </div>
+        <div class="handle left"></div>
+        <div class="handle right"></div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="menu-head">
+        <div>
+          <h2>Thực đơn công việc</h2>
+          <p>
+            Sửa danh sách link trong file <strong>links.js</strong>. Giao diện,
+            hiệu ứng và chức năng đã được tách riêng để sau này nâng cấp dễ hơn.
+          </p>
+        </div>
+
+        <label class="search">
+          <span aria-hidden="true">Tim</span>
+          <input id="searchInput" placeholder="Tìm món: nghỉ phép, SAP, hóa đơn..." />
+        </label>
+      </div>
+
+      <div class="tabs" id="tabs" aria-label="Nhóm link"></div>
+      <div class="grid" id="linkGrid"></div>
+      <div class="empty" id="emptyState">Chưa thấy món nào khớp. Thử tìm bằng từ khóa khác nhé.</div>
+    </section>
+  </main>
+
+  <footer class="footer" id="note">
+    <strong>Cách dùng nhanh</strong>
+    <span>
+      Thay các URL mẫu trong <strong>links.js</strong> bằng link thật, rồi tải cả thư mục lên GitHub Pages.
+    </span>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="links.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
 
