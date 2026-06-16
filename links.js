@@ -11,7 +11,7 @@ const links = [
     name: "SAP kế toán",
     desc: "Tra cứu, hạch toán và theo dõi số liệu tài chính.",
     category: "Tài chính",
-    icon: "S",
+    icon: "Chăm một chút 105K - làm tẹt ga",
     tag: "SAP",
     url: "https://sap.viettelcommerce.com.vn:40000/sld/saml2/idp/sso"
   },
