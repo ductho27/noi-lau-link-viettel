@@ -13,7 +13,7 @@ const links = [
     category: "Tài chính",
     icon: "S",
     tag: "SAP",
-    url: "https://example.com/sap"
+    url: "https://sap.viettelcommerce.com.vn:40000/sld/saml2/idp/sso"
   },
   {
     name: "vOffice",
@@ -21,7 +21,7 @@ const links = [
     category: "Văn bản",
     icon: "V",
     tag: "Ký số",
-    url: "https://example.com/voffice"
+    url: "http://voffice.viettel.vn/app-view/"
   },
   {
     name: "Báo cáo công nợ",
@@ -36,8 +36,8 @@ const links = [
     desc: "Tra cứu, tải và kiểm tra hóa đơn phục vụ kê khai, thanh toán.",
     category: "Tài chính",
     icon: "H",
-    tag: "Invoice",
-    url: "https://example.com/hoa-don"
+    tag: "V-Invoice",
+    url: "https://vinvoice.viettel.vn/account/login"
   },
   {
     name: "Kho biểu mẫu",
@@ -56,12 +56,12 @@ const links = [
     url: "https://example.com/lich-hop"
   },
   {
-    name: "Kho tài liệu dự án",
+    name: "Quản lý hợp đồng",
     desc: "Lưu hợp đồng, phụ lục, hồ sơ nghiệm thu và tài liệu dự án.",
     category: "Dự án",
     icon: "D",
     tag: "Drive",
-    url: "https://example.com/tai-lieu-du-an"
+    url: "http://10.255.50.193/cm/editcontract/9b750c63-4b21-4a1f-9a26-6c77e64070e1"
   },
   {
     name: "Hỗ trợ IT",
