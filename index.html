@@ -15,7 +15,7 @@
 
     <nav class="nav" aria-label="Điều hướng chính">
       <button class="active" data-jump="hero">Trang chủ</button>
-      <button data-jump="menu">Thực đơn link</button>
+      <button data-jump="menu" data-show-all="true">Thực đơn link</button>
       <button data-jump="note">Ghi chú</button>
     </nav>
   </header>
@@ -31,7 +31,7 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn primary" href="#menu">Mở thực đơn link</a>
+          <a class="btn primary" href="#menu" data-jump="menu" data-show-all="true">Mở thực đơn link</a>
           <button class="btn secondary" id="randomBtn">Gợi ý món hôm nay</button>
         </div>
       </div>
@@ -46,7 +46,7 @@
         <button class="ingredient i3" data-pick="Văn bản">Văn bản</button>
         <button class="ingredient i4" data-pick="Báo cáo">Báo cáo</button>
 
-        <div class="pot">
+        <div class="pot" id="hotpotButton" role="button" tabindex="0" aria-label="Mở toàn bộ thực đơn link">
           <span class="bubble"></span>
           <span class="bubble"></span>
           <span class="bubble"></span>
@@ -67,7 +67,7 @@
         </div>
 
         <label class="search">
-          <span aria-hidden="true">Tim</span>
+          <span aria-hidden="true">Tìm</span>
           <input id="searchInput" placeholder="Tìm món: nghỉ phép, SAP, hóa đơn..." />
         </label>
       </div>
@@ -91,4 +91,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-
