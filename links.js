@@ -3,7 +3,7 @@ const links = [
     name: "Xin nghỉ phép",
     desc: "Cổng đăng ký nghỉ phép, nghỉ bù, làm việc từ xa.",
     category: "Nhân sự",
-    icon: "Lười một chút 99K - nghỉ thả ga",
+    icon: "L",
     tag: "HR",
     url: "https://hcm44.sapsf.com/sf/home?bplte_company=viettel&_s.crb=P%252bhr1FyvFGLZvRekJAM1DQkZo0zFY09BmypyWcmxN4A%253d"
   },
@@ -11,7 +11,7 @@ const links = [
     name: "SAP kế toán",
     desc: "Tra cứu, hạch toán và theo dõi số liệu tài chính.",
     category: "Tài chính",
-    icon: "Chăm một chút 105K - làm tẹt ga",
+    icon: "C",
     tag: "SAP",
     url: "https://sap.viettelcommerce.com.vn:40000/sld/saml2/idp/sso"
   },
