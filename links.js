@@ -3,7 +3,7 @@ const links = [
     name: "Xin nghỉ phép",
     desc: "Cổng đăng ký nghỉ phép, nghỉ bù, làm việc từ xa.",
     category: "Nhân sự",
-    icon: "N",
+    icon: "Lười một chút 99K - nghỉ thả ga",
     tag: "HR",
     url: "https://hcm44.sapsf.com/sf/home?bplte_company=viettel&_s.crb=P%252bhr1FyvFGLZvRekJAM1DQkZo0zFY09BmypyWcmxN4A%253d"
   },
